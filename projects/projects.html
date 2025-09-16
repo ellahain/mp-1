@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | Resume</title>
+    <link rel="stylesheet" href="projects.css" type="text/css">
+    <!--The following 3 lines are from Google Font's API to use in my site-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--This div is for squeezing the sides with margins-->
+    <div id="page-wrapper">
+        <header>
+            <h1>Ella's Resume</h1>
+            <p>Welcome to my resume!</p>
+        </header>
+        <!-- This div is so that responsive design can be implemented for the nav and main-->
+        <div id="container">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../education/edu.html">Education</a></li>
+                    <li><a href="../work/work.html">Work</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="../skills/skills.html">Skills</a></li>
+                    <li><a href="../extracurriculars/extra.html">Extracurriculars</a></li>
+                </ul>
+            </nav>
+            <main>
+                <!--This div holds the background img of the calc-->
+                <div class="calculator">
+                    <img src="classroom.jpg" alt="classroom">
+                    <!--This header is positioned based on the background img-->
+                    <h3 class="at-top">Projects: Classroom Calculator</h3>
+                    <!-- This div holds the inputs, labels and buttons and is positioned based on the background img-->
+                    <div class="centered">
+                        <label for="first-number">First Number <br></label><input type="text" id="first-number"><br>
+                        <label for="second-number">Second Number <br></label><input type="text" id="second-number"><br>
+                        <div id="proj-buttons">
+                            <button onClick="addition()">+</button>
+                            <button onClick="subtraction()">-</button>
+                            <button onClick="mult()">*</button>
+                            <button onClick="division()">/</button>
+                            <button onClick="power()">**</button>
+                            <button onClick="clears()">Clear</button>
+                        </div>
+                        <h2 id="output"></h2>
+                </div>
+                    <script src="calc.js"></script>
+                </div>
+            </main>
+        </div>
+        <footer>
+            <p>All rights reserved by Ella Hain <a href="">Credits</a> &#169;</p>
+        </footer>
+    </div>
+</body>
+</html>

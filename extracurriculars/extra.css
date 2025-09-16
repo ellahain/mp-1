@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*This wraps the sides with margins*/
+#page-wrapper {
+    width: 80vw;
+    margin: 0 auto;
+}
+
+/*This sets up the nav and main in a row to be changed responsively*/
+#container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    text-align: center;
+}
+
+/*The following is the styling for the nav bar*/
+nav {
+    background-color: #916C80;
+    width: 30%;
+}
+
+nav ul {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+}
+
+nav li {
+    border: 3px solid #321325;
+    background-color: #321325;
+    margin-top: 20%;
+    padding: 3%;
+}
+
+nav a {
+    text-decoration: none;
+    font: calc(2px + 2vw) "Sniglet", system-ui;
+    color: white;
+}
+
+/*Below is the styling for the h3's and main content*/
+h3 {
+    font: calc(2px + 2vw) "Roboto";
+}
+
+main {
+    background-color: #DDF2EB;
+    color: #3D0814;
+    height: 100vh;
+    width: 70%;
+    padding: 5%;
+    font: calc(2px + 1.25vw) Sniglet, system-ui;
+}
+
+main p {
+    text-align: left;
+    border-left: 2px solid #321325;
+    padding-left: 1%;
+}
+
+/*Styling for any images on this page*/
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*Below is styling for the header and footer and content within*/
+header, footer {
+    background-color: #042A2B;
+    color: white;
+    padding: 2%;
+    font: calc(2px + 1.25vw) "Roboto";
+}
+
+footer a {
+    color: lightgray;
+}
+
+/*Styling for the table to organize contents within*/
+td {
+    padding-top: 10%;
+    font-size: calc(2px + 1.25vw);
+}
+
+td ul {
+    padding-left: 20%;
+    text-align: left;
+}
+
+/*Below this line is my mobile design*/
+@media screen and (max-width: 1000px){
+
+    /*This changes the screen from two columns (row) to one column*/
+    #container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    /*Moves header info to the center*/
+    header {
+        text-align: center;
+    }
+
+    /*Below is styling for the nav now in horizontal formatting*/
+    nav {
+        background-color: #916C80;
+        width: 100%;
+        padding: 1%;
+    }
+
+    nav ul {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    nav li {
+        border: 3px solid #321325;
+        background-color: #321325;
+        margin-top: 0;
+        padding: 0;
+    }
+
+    /*Main content now spans the full width*/
+    main {
+        background-color: #DDF2EB;
+        height: 100vh;
+        width: 100%;
+    }
+
+    /*Styling for centering table on new screen layout*/
+    table, tr, td {
+        margin: 0 auto;
+    }
+}
+
